@@ -114,4 +114,4 @@ The project includes:
 
 ### 5. Conclusion
 
-The project demonstrates data cleaning, validation, exploratory data analysis, aggregation, data visualisation, spreadsheet analysis, and reporting using Python, pandas, NumPy, and Microsoft Excel.mm
+The project demonstrates data cleaning, validation, exploratory data analysis, aggregation, data visualisation, spreadsheet analysis, and reporting using Python, pandas, NumPy, and Microsoft Excel.
